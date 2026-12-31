@@ -1,11 +1,11 @@
 # BÀI LÀM PHA 1 – HACKATHON 01
 
 - **Mã đề:** 08
-- **Họ tên:**
-- **Lớp:**
-- **Link repository:**
-- **Hệ điều hành (Windows/macOS):**
-- **Trình duyệt dùng để kiểm tra (Chrome/Edge…):**
+- **Họ tên: Mai Quân Minh**
+- **Lớp: HNKS26CNTT4**
+- **Link repository: [github.com/WaterproofPaint22/HNKS26CNTT4_GDWeb_H01](https://github.com/WaterproofPaint22/HNKS26CNTT4_GDWeb_H01)**
+- **Hệ điều hành (Windows/macOS): Windows**
+- **Trình duyệt dùng để kiểm tra (Chrome/Edge…): Cốc Cốc**
 
 > Pha 1 chấm trực tiếp trên các file trong thư mục tranggiay. Đánh dấu `[x]` vào các mục đã làm để tự kiểm tra.
 
